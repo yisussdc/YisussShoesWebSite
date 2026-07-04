@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YisussShoes | Diseño y Marca de Calzado Exclusivo</title>
+  <meta name="description" content="YisussShoes es una firma de diseño de calzado premium. Fusionamos el arte contemporáneo, la comodidad y el lujo urbano en cada par. Explora nuestro catálogo exclusivo.">
+  
+  <!-- Google Fonts: Playball (Script), Playfair Display (Serif) y Montserrat (Body fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playball&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="hero" class="hero-section">
+  <!-- Video de fondo -->
+  <div class="video-container">
+    <video id="bg-video" autoplay muted loop playsinline>
+      <source src="background.mp4" type="video/mp4">
+    </video>
+  </div>
+  <!-- Contenido sobre el video -->
+  <div class="hero-content">
+    <h1 class="hero-title script-title">Escultura para tus pies</h1>
+    <p class="hero-tagline">Donde el diseño contemporáneo se fusiona con la identidad urbana.</p>
+    <div class="hero-actions">
+      <a href="#catalog" class="btn btn-primary">EXPLORAR CATALOGO</a>
+    </div>
+  </div>
+  <div class="hero-overlay"></div>
+</section>
+
+  <!-- Barra de navegación principal -->
+  <header class="main-header">
+    <div class="header-container">
+      <!-- Botón Hamburguesa de Menú a la izquierda -->
+      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menú de navegación">
+        <span class="menu-btn-line"></span>
+        <span class="menu-btn-line"></span>
+        <span class="menu-btn-line"></span>
+      </button>
+
+      <!-- Espaciador central para mantener el logo a la derecha -->
+      <div class="header-center"></div>
+
+      <!-- Logo flotante a la derecha (PNG transparente) -->
+      <div class="logo-container">
+        <a href="#hero" class="logo-link">
+          <img src="assets/logo_transparent.png" alt="YisussShoes Logo" class="brand-logo">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú desplegable a pantalla completa (Overlay) -->
+  <div id="menu-overlay" class="menu-overlay" aria-hidden="true">
+    <button id="menu-close" class="close-btn" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <nav class="overlay-nav">
+      <ul class="menu-list">
+        <li><a href="#hero" class="menu-item-link">INICIO</a></li>
+        <li><a href="#about" class="menu-item-link">QUIÉNES SOMOS</a></li>
+        <li><a href="#catalog" class="menu-item-link">CATÁLOGO</a></li>
+        <li><a href="#contact" class="menu-item-link">CONTACTOS & REDES</a></li>
+      </ul>
+    </nav>
+    <div class="menu-footer">
+      <p class="menu-subtitle">SÍGUENOS</p>
+      <div class="menu-socials">
+        <a href="https://instagram.com/yisussshoes" target="_blank" rel="noopener" class="social-icon">INSTAGRAM</a>
+        <span class="separator">/</span>
+        <a href="https://tiktok.com/@yisussshoes" target="_blank" rel="noopener" class="social-icon">TIKTOK</a>
+        <span class="separator">/</span>
+        <a href="https://pinterest.com/yisussshoes" target="_blank" rel="noopener" class="social-icon">PINTEREST</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sección Quiénes Somos -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text-wrapper">
+          <span class="section-label">NUESTRO MANIFIESTO</span>
+          <h2 class="section-title">YISUSSSHOES</h2>
+          <p class="about-paragraph highlight">
+            No creamos calzado para seguir tendencias. Diseñamos piezas de colección que caminan por la frontera entre el arte contemporáneo y la alta costura urbana.
+          </p>
+          <p class="about-paragraph">
+            Fundada en la intersección de la audacia estilística y la ingeniería de precisión, cada silueta de YisussShoes pasa por un riguroso proceso de conceptualización. Desarrollamos nuestras propias hormas, seleccionamos cueros y textiles experimentales de la más alta gama, y dotamos a cada modelo de detalles que cuentan una historia visual única.
+          </p>
+        </div>
+        <div class="about-visual">
+          <div class="visual-card">
+            <span class="visual-number">05</span>
+            <span class="visual-text">Conceptos Exclusivos Lanzados</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Catálogo de Productos -->
+  <section id="catalog" class="catalog-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">COLECCIÓN ACTIVA</span>
+        <h2 class="section-title">EL CATÁLOGO</h2>
+        <p class="section-desc">Selecciona un modelo para desplegar detalles, especificaciones de diseño y precios exclusivos.</p>
+      </div>
+
+      <!-- Grid de Calzados -->
+      <div class="catalog-grid">
+
+        <!-- PRODUCTO 1: SHADOW HIGH-TOP -->
+        <div class="product-card" id="card-shadow">
+          <!-- Galería interactiva con carrusel de 2 fotos -->
+          <div class="product-gallery" data-current-slide="0">
+            <div class="gallery-wrapper">
+              <img src="assets/shadow_1.jpg" alt="Yisuss Shadow High-Top - Vista Lateral" class="gallery-img active">
+              <img src="assets/shadow_2.jpg" alt="Yisuss Shadow High-Top - Vista Suela y Talón" class="gallery-img">
+            </div>
+            <!-- Controles del carrusel -->
+            <button class="gallery-control prev-btn" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="gallery-control next-btn" aria-label="Siguiente imagen">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <!-- Indicadores -->
+            <div class="gallery-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="product-badge">NUEVO LANZAMIENTO</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <!-- Nombre en Serif -->
+              <h3 class="product-name">SHADOW HIGH-TOP</h3>
+              <!-- Precio en Calibri Negrita -->
+              <span class="product-price">$260 USD</span>
+            </div>
+            <p class="product-short-desc">Zapatilla urbana de alta gama confeccionada en cuero graneado con patrón orgánico.</p>
+            
+            <!-- Botón para desplegar detalles -->
+            <button class="details-toggle-btn" aria-expanded="false">
+              <span>VER DETALLES Y MATERIALES</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <!-- Panel desplegable de detalles (Calibri Negrita en especificaciones y detalles) -->
+            <div class="product-details-panel">
+              <div class="panel-content">
+                <div class="detail-row">
+                  <span class="detail-label">Concepto de Diseño</span>
+                  <p class="detail-val">Shadow representa nuestra visión del calzado urbano monocromático. El patrón de hoja abstracto en los costados simboliza el movimiento dinámico urbano.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Especificaciones</span>
+                  <ul class="detail-list">
+                    <li>100% Cuero premium de grano completo (Full Grain).</li>
+                    <li>Suela exterior vulcanizada en contraste con costura perimetral.</li>
+                    <li>Interior acolchado de malla transpirable y plantilla de espuma con memoria.</li>
+                    <li>Cordones encerados de algodón de alta resistencia.</li>
+                  </ul>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Tallas Disponibles</span>
+                  <p class="detail-val">38, 39, 40, 41, 42, 43, 44, 45 (Horma normal, pedir talla habitual).</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Disponibilidad</span>
+                  <p class="detail-val text-stock">Unidades Limitadas - Edición Numerada</p>
+                </div>
+                <div class="panel-actions">
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Me%20interesa%20adquirir%20el%20modelo%20Yisuss%20Shadow%20High-Top%20en%20talla..." target="_blank" rel="noopener" class="btn btn-secondary btn-block">ORDENAR PIEZA</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 2: RUBY SUEDE HIGH-TOP -->
+        <div class="product-card" id="card-ruby">
+          <!-- Galería interactiva con carrusel de 2 fotos -->
+          <div class="product-gallery" data-current-slide="0">
+            <div class="gallery-wrapper">
+              <img src="assets/ruby_1.jpg" alt="Yisuss Ruby Suede High-Top - Vista Diagonal" class="gallery-img active">
+              <img src="assets/ruby_2.jpg" alt="Yisuss Ruby Suede High-Top - Vista Cenital" class="gallery-img">
+            </div>
+            <button class="gallery-control prev-btn" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="gallery-control next-btn" aria-label="Siguiente imagen">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <div class="gallery-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="product-badge">COLOR EXCLUSIVO</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">RUBY SUEDE HIGH-TOP</h3>
+              <span class="product-price">$285 USD</span>
+            </div>
+            <p class="product-short-desc">Edición artesanal de gamuza color rojo borgoña con detalles en cromo mate.</p>
+            
+            <button class="details-toggle-btn" aria-expanded="false">
+              <span>VER DETALLES Y MATERIALES</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="product-details-panel">
+              <div class="panel-content">
+                <div class="detail-row">
+                  <span class="detail-label">Concepto de Diseño</span>
+                  <p class="detail-val">Creado para resaltar en la escena artística. Su gamuza de color rojo rubí intenso se complementa con una placa metálica de marca ("AETHER/TEK") y suela en tono caramelo.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Especificaciones</span>
+                  <ul class="detail-list">
+                    <li>Gamuza (Suede) italiana premium repelente al agua y al polvo.</li>
+                    <li>Suela de goma natural de color caramelo (Gum Sole) de máxima flexibilidad.</li>
+                    <li>Placa metálica grabada en cromo mate satinado.</li>
+                    <li>Detalles laterales en cuero negro texturizado cortado con láser.</li>
+                  </ul>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Tallas Disponibles</span>
+                  <p class="detail-val">39, 40, 41, 42, 43, 44 (Edición muy limitada).</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Disponibilidad</span>
+                  <p class="detail-val text-stock">Solo 15 unidades por talla producidas.</p>
+                </div>
+                <div class="panel-actions">
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Me%20interesa%20adquirir%20el%20modelo%20Yisuss%20Ruby%20Suede%20en%20talla..." target="_blank" rel="noopener" class="btn btn-secondary btn-block">ORDENAR PIEZA</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 3: NOMAD COMBAT BOOT -->
+        <div class="product-card" id="card-nomad">
+          <!-- Galería interactiva con carrusel de 2 fotos -->
+          <div class="product-gallery" data-current-slide="0">
+            <div class="gallery-wrapper">
+              <img src="assets/nomad_1.jpg" alt="Yisuss Nomad Combat Boot - Vista Lateral" class="gallery-img active">
+              <img src="assets/nomad_2.jpg" alt="Yisuss Nomad Combat Boot - Vista Cenital en Pareja" class="gallery-img">
+            </div>
+            <button class="gallery-control prev-btn" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="gallery-control next-btn" aria-label="Siguiente imagen">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <div class="gallery-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="product-badge">OUTDOOR & MILITAR</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">NOMAD COMBAT BOOT</h3>
+              <span class="product-price">$310 USD</span>
+            </div>
+            <p class="product-short-desc">Bota táctica de alto rendimiento construida para resistir cualquier terreno urbano o natural.</p>
+            
+            <button class="details-toggle-btn" aria-expanded="false">
+              <span>VER DETALLES Y MATERIALES</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="product-details-panel">
+              <div class="panel-content">
+                <div class="detail-row">
+                  <span class="detail-label">Concepto de Diseño</span>
+                  <p class="detail-val">Nomad fusiona el calzado táctico militar con el minimalismo urbano contemporáneo. Destaca por su hebilla metálica de liberación rápida (Quick-Release Cobrax) y su robustez escultural.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Especificaciones</span>
+                  <ul class="detail-list">
+                    <li>Piel nobuck premium y paneles de nylon balístico Ripstop de alta tenacidad.</li>
+                    <li>Correa de tobillo ajustable con hebilla metálica táctica.</li>
+                    <li>Suela todoterreno de goma antideslizante con amortiguación de EVA.</li>
+                    <li>Logotipo de Yisuss grabado con calor en relieve tridimensional.</li>
+                  </ul>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Tallas Disponibles</span>
+                  <p class="detail-val">38, 39, 40, 41, 42, 43, 44, 45 (Bota amplia, si usas media talla recomendamos pedir la menor).</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Disponibilidad</span>
+                  <p class="detail-val text-stock">Stock disponible para despacho inmediato.</p>
+                </div>
+                <div class="panel-actions">
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Me%20interesa%20adquirir%20el%20modelo%20Yisuss%20Nomad%20Combat%20Boot%20en%20talla..." target="_blank" rel="noopener" class="btn btn-secondary btn-block">ORDENAR PIEZA</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 4: FOREST RANGER BOOT -->
+        <div class="product-card" id="card-forest">
+          <!-- Galería interactiva con carrusel de 2 fotos -->
+          <div class="product-gallery" data-current-slide="0">
+            <div class="gallery-wrapper">
+              <img src="assets/forest_1.jpg" alt="Yisuss Forest Ranger Boot - Vista en Entorno Natural" class="gallery-img active">
+              <img src="assets/forest_2.jpg" alt="Yisuss Forest Ranger Boot - Vista Posterior" class="gallery-img">
+            </div>
+            <button class="gallery-control prev-btn" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="gallery-control next-btn" aria-label="Siguiente imagen">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <div class="gallery-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="product-badge">EDICIÓN ECO-DESERT</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">FOREST RANGER BOOT</h3>
+              <span class="product-price">$295 USD</span>
+            </div>
+            <p class="product-short-desc">Calzado híbrido de color verde militar oliva con protección reforzada y hebilla Cobra.</p>
+            
+            <button class="details-toggle-btn" aria-expanded="false">
+              <span>VER DETALLES Y MATERIALES</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="product-details-panel">
+              <div class="panel-content">
+                <div class="detail-row">
+                  <span class="detail-label">Concepto de Diseño</span>
+                  <p class="detail-val">La Forest Ranger es una bota de aventura que redefine los límites entre el equipamiento técnico de campo y la alta costura. Diseñada para entusiastas del aire libre y el diseño utilitario.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Especificaciones</span>
+                  <ul class="detail-list">
+                    <li>Tejido Canvas de alta resistencia con revestimiento hidrófugo.</li>
+                    <li>Soporte de tobillo acolchado con correa elástica y cierre Cobra de liberación rápida.</li>
+                    <li>Puntera y talonera de goma reforzada para protección contra impactos.</li>
+                    <li>Logotipo minimalista termoformado en el panel del talón.</li>
+                  </ul>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Tallas Disponibles</span>
+                  <p class="detail-val">39, 40, 41, 42, 43, 44, 45.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Disponibilidad</span>
+                  <p class="detail-val text-stock">Lanzamiento Exclusivo de Temporada.</p>
+                </div>
+                <div class="panel-actions">
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Me%20interesa%20adquirir%20el%20modelo%20Yisuss%20Forest%20Ranger%20en%20talla..." target="_blank" rel="noopener" class="btn btn-secondary btn-block">ORDENAR PIEZA</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCTO 5: CANVAS WING HIGH-TOP -->
+        <div class="product-card" id="card-canvas">
+          <!-- Galería interactiva con carrusel de 2 fotos -->
+          <div class="product-gallery" data-current-slide="0">
+            <div class="gallery-wrapper">
+              <img src="assets/canvas_1.jpg" alt="Yisuss Canvas Wing High-Top - Vista Lateral" class="gallery-img active">
+              <img src="assets/canvas_2.jpg" alt="Yisuss Canvas Wing High-Top - Vista Posterior" class="gallery-img">
+            </div>
+            <button class="gallery-control prev-btn" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="gallery-control next-btn" aria-label="Siguiente imagen">
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <div class="gallery-dots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+            </div>
+            <span class="product-badge">NUEVO CONCEPTO</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <h3 class="product-name">CANVAS WING HIGH-TOP</h3>
+              <span class="product-price">$240 USD</span>
+            </div>
+            <p class="product-short-desc">Modelo casual de lona premium color caqui con relieve de ala y suela dentada caramelo.</p>
+            
+            <button class="details-toggle-btn" aria-expanded="false">
+              <span>VER DETALLES Y MATERIALES</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="product-details-panel">
+              <div class="panel-content">
+                <div class="detail-row">
+                  <span class="detail-label">Concepto de Diseño</span>
+                  <p class="detail-val">Canvas Wing reinterpreta las clásicas zapatillas de lona para el día a día. Agrega un ala estructurada de cuero en relieve sobre el talón y una suela estriada de goma natural vulcanizada.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Especificaciones</span>
+                  <ul class="detail-list">
+                    <li>Tela canvas (lona) de alta resistencia de 12oz.</li>
+                    <li>Parche lateral de ala en cuero genuino texturizado.</li>
+                    <li>Suela y puntera de goma natural vulcanizada de color caramelo con relieve estriado.</li>
+                    <li>Plantilla interior ergonómica acolchada de alta densidad.</li>
+                  </ul>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Tallas Disponibles</span>
+                  <p class="detail-val">38, 39, 40, 41, 42, 43, 44, 45.</p>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">Disponibilidad</span>
+                  <p class="detail-val text-stock">Unidades limitadas - Lanzamiento especial.</p>
+                </div>
+                <div class="panel-actions">
+                  <a href="https://wa.me/5491100000000?text=Hola!%20Me%20interesa%20adquirir%20el%20modelo%20Yisuss%20Canvas%20Wing%20en%20talla..." target="_blank" rel="noopener" class="btn btn-secondary btn-block">ORDENAR PIEZA</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Contacto e Redes Sociales -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-branding">
+          <!-- Logo flotante transparente en el footer también -->
+          <img src="assets/logo_transparent.png" alt="YisussShoes Logo" class="footer-logo">
+          <p class="branding-tagline">El futuro del diseño de calzado, moldeado en el presente.</p>
+        </div>
+
+        <div class="contact-links-group">
+          <div class="links-col">
+            <h4 class="links-title">ENLACES</h4>
+            <ul class="footer-links">
+              <li><a href="#hero">INICIO</a></li>
+              <li><a href="#about">QUIÉNES SOMOS</a></li>
+              <li><a href="#catalog">CATÁLOGO</a></li>
+            </ul>
+          </div>
+
+          <div class="links-col">
+            <h4 class="links-title">REDES SOCIALES</h4>
+            <ul class="footer-links">
+              <li><a href="https://instagram.com/yisussshoes" target="_blank" rel="noopener">INSTAGRAM</a></li>
+              <li><a href="https://tiktok.com/@yisussshoes" target="_blank" rel="noopener">TIKTOK</a></li>
+              <li><a href="https://pinterest.com/yisussshoes" target="_blank" rel="noopener">PINTEREST</a></li>
+              <li><a href="https://behance.net/yisussshoes" target="_blank" rel="noopener">BEHANCE</a></li>
+            </ul>
+          </div>
+
+          <div class="links-col">
+            <h4 class="links-title">CONTACTO DIRECTO</h4>
+            <p class="contact-info-text">yisussshoes@studio.com</p>
+            <p class="contact-info-text">WhatsApp: +54 9 11 0000-0000</p>
+            <p class="contact-info-text">Buenos Aires, Argentina | Global Shipping</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4 class="newsletter-title">SUSCRÍBETE AL CÍRCULO INTERNO</h4>
+        <p class="newsletter-subtitle">Recibe notificaciones exclusivas de lanzamientos y preventas privadas.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Bienvenido al Círculo Exclusivo.'); this.reset();">
+          <input type="email" placeholder="TU CORREO ELECTRÓNICO" required aria-label="Correo electrónico para newsletter">
+          <button type="submit" class="btn btn-form">SUSCRIBIRSE</button>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 YisussShoes Studio. Todos los derechos reservados. Diseñado por Antigravity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enlace al script JS -->
+  <script src="app.js"></script>
+</body>
+</html>
